@@ -1,6 +1,6 @@
 {
   "name": "clerk",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Clerk authentication toolkit for Cursor - setup guides, MCP server, and specialized skills for frameworks, mobile apps, organizations, billing, webhooks, testing, and more.",
   "author": {
     "name": "Clerk",
@@ -36,6 +36,7 @@
     "submodules/skills/skills/clerk-cli",
     "submodules/skills/skills/clerk-custom-ui",
     "submodules/skills/skills/clerk-setup",
+    "submodules/skills/skills/clerk-migrate",
     "submodules/skills/skills/clerk-billing",
     "submodules/skills/skills/clerk-orgs",
     "submodules/skills/skills/clerk-testing",
