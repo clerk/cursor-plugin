@@ -13,7 +13,9 @@ The Clerk plugin for [Cursor](https://cursor.com) gives Cursor the tools and ski
 |-------|---------|
 | `clerk` | Router - automatically routes to the right skill based on your task |
 | `clerk-setup` | Add Clerk authentication to any supported framework |
+| `clerk-migrate` | Migrate users into Clerk from another auth provider or between Clerk instances |
 | `clerk-backend-api` | Browse and execute Clerk Backend API requests |
+| `clerk-cli` | Run the Clerk CLI for user, org, and instance management, webhook testing, and logs |
 | `clerk-custom-ui` | Custom sign-in/sign-up flows and appearance |
 | `clerk-nextjs-patterns` | Advanced Next.js patterns - proxy, Server Actions, caching |
 | `clerk-react-patterns` | React SPA patterns with hooks and protected routes |
@@ -23,7 +25,6 @@ The Clerk plugin for [Cursor](https://cursor.com) gives Cursor the tools and ski
 | `clerk-react-router-patterns` | React Router v7 loaders, actions, SSR, and protected routes |
 | `clerk-tanstack-patterns` | TanStack React Start server functions and route guards |
 | `clerk-chrome-extension-patterns` | Chrome Extension popup, sidepanel, sync host, and server auth |
-| `clerk-expo-patterns` | Expo and React Native auth patterns with SecureStore and deep linking |
 | `clerk-android` | Native Android auth with Kotlin and Jetpack Compose |
 | `clerk-expo` | Native Expo auth with prebuilt and custom flows |
 | `clerk-swift` | Native Swift and iOS auth with ClerkKit and ClerkKitUI |
